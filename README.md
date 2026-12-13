@@ -63,9 +63,9 @@ I led the teaching assistant team for **Dr. Nastooh Taheri Javan** in Spring 202
 
 #### Data Mining
 
-I served as Head Teaching Assistant for both sections of Data Mining in Spring 2026.
+I helped prepare exercises, project materials, and worked solutions across the Fall 2026 sections taught by **Dr. Maryam Amir Mazlaghani** and **Dr. Ehsan Nazerfard**. Students practiced data mining methods through individual problems and project work.
 
-[Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/data-mining/Spring2026)
+[Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/data-mining/Fall2026)
 
 ### Teaching Assistant
 
@@ -80,12 +80,6 @@ I helped with the homework series and worked solutions in **Dr. Masoud Sabaei**â
 I supported homework and a three-phase systems project in **Dr. Seyed Ahmad Javadi**â€™s Fall 2025 course.
 
 [Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Fall2025)
-
-#### Data Mining
-
-I helped prepare exercises, project materials, and worked solutions across the Fall 2026 sections taught by **Dr. Maryam Amir Mazlaghani** and **Dr. Ehsan Nazerfard**. Students practiced data mining methods through individual problems and project work.
-
-[Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/data-mining/Fall2026)
 
 ### Grader
 
