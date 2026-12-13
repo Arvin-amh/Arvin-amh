@@ -58,8 +58,10 @@ I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirka
 
 | Repository | Last push |
 | --- | --- |
-| [HavaNama-Arvin](https://github.com/Arvin-amh/HavaNama-Arvin) | 2026-12-13 |
-| [aca-simulation-lab](https://github.com/Arvin-amh/aca-simulation-lab) | 2026-12-13 |
+| [citylab-airport](https://github.com/Arvin-amh/citylab-airport) | 2026-12-13 |
+| [saltysoft-farsi-aid](https://github.com/Arvin-amh/saltysoft-farsi-aid) | 2026-12-13 |
+| [web-log-analytics-mapreduce-spark](https://github.com/Arvin-amh/web-log-analytics-mapreduce-spark) | 2026-12-13 |
+| [real-time-scheduling-simso](https://github.com/Arvin-amh/real-time-scheduling-simso) | 2026-12-13 |
 
 ### Recently merged pull requests
 
