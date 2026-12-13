@@ -1,6 +1,6 @@
 # Project portfolio
 
-Projects across software, computer systems, embedded development, and data. Each repository describes the implementation and how to run or reproduce it.
+Projects across software, computer systems, embedded development, and data. Follow each link for its implementation overview and, where available, source code and setup instructions.
 
 ## Applications and games
 
@@ -8,6 +8,7 @@ Projects across software, computer systems, embedded development, and data. Each
 - [Dino Evolution](https://github.com/Arvin-amh/dino-evolution)
 - [InkedLin Server](https://github.com/Arvin-amh/inkedlin-server-midterm)
 - [InkedLin Desktop](https://github.com/Arvin-amh/inkedlin-desktop)
+- [LensEcho for Ray-Ban Meta](projects/lensecho.md)
 - [Nava](https://github.com/Arvin-amh/nava-music-and-social)
 - [SaltySoft FarsiAid](https://github.com/Arvin-amh/saltysoft-farsi-aid)
 - [HavaNama](https://github.com/Arvin-amh/HavaNama-Arvin)

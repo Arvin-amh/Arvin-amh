@@ -24,15 +24,15 @@
   <a href="#recent-public-work">Public activity</a>
 </p>
 
-I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirkabir University of Technology. I build software that makes system behavior easier to inspect. My work includes processor and cache simulators, a Persian-language weather dashboard, and contributions to an Android music app. At Tehran Polytechnic, I help students understand computer systems through examples, assignments, and hands-on programming.
+I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirkabir University of Technology. I build software across embedded, mobile, and desktop systems, from processor and cache simulators to a companion app for Ray-Ban Meta smart glasses. At Tehran Polytechnic, I help students understand computer systems through examples, assignments, and hands-on programming.
 
 ## Selected projects
 
 | Project | What I built or contributed |
 | --- | --- |
 | [ACA Simulation Lab](https://github.com/Arvin-amh/aca-simulation-lab) | An interactive lab for comparing Scoreboarding and Tomasulo instruction scheduling, testing cache replacement policies, and exploring MESI coherence and false sharing with configurable traces. **React, TypeScript, Python, FastAPI.** |
-| [HavaNama](https://github.com/Arvin-amh/HavaNama-Arvin) · [Live demo](https://arvin-amh.github.io/HavaNama-Arvin/) | A right-to-left weather dashboard with Persian and English city search, a seven-day forecast, and a browser cache that keeps the last available results accessible when a request fails. **JavaScript, HTML, CSS, Open-Meteo.** |
-| [CityLab Airport](https://github.com/Arvin-amh/citylab-airport) · [Team source](https://github.com/Arvin-amh/Computer-Graphics-Fall-2026/tree/team17/teams/team17/src) | A team-built, navigable 3D airport scene. I worked on terminal interiors, parking and circulation routes, runway geometry, and how visitors move through the scene. **C++17, OpenGL, CMake.** |
+| [LensEcho](projects/lensecho.md) | An iPhone and Apple Watch companion for Ray-Ban Meta Gen 3 glasses. It sends photos captured with the glasses to Codex, plays spoken replies over Bluetooth, and syncs the answers to Apple Watch. It also supports Persian voice follow-ups in the same conversation. **Swift, watchOS, Meta Wearables SDK, Node.js, Piper.** |
+| [InkedLin Desktop](https://github.com/Arvin-amh/inkedlin-desktop) · [Server milestone](https://github.com/Arvin-amh/inkedlin-server-midterm) | A full-stack professional networking app with profiles, a feed, comments, messaging, and job listings. I co-built the project across two milestones and worked on the Java server, PostgreSQL access, and post handling. The JavaFX desktop client connects to that backend. **Java, JavaFX, PostgreSQL, Maven.** |
 | [Nava](https://github.com/Arvin-amh/nava-music-and-social) · [My pull requests](https://github.com/AmirhosseinAghighi/Nava/pulls?q=is%3Apr+author%3AArvin-amh) | A team Android app for music streaming and messaging. My contributions include paginated search, playback and playlist interactions, and real-time conversations. **Kotlin, Jetpack Compose, Media3, Supabase.** |
 
 [Browse the complete project portfolio](PROJECTS.md) · [All public repositories](https://github.com/Arvin-amh?tab=repositories)
@@ -45,41 +45,41 @@ I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirka
 
 #### Computer Architecture
 
-For **Dr. Hamid Reza Zarandi**’s Spring 2026 course, I coordinated homework and solutions and helped prepare review material on number representation, ALU design, and caches. Our review sessions used worked problems to explain how datapaths and memory systems behave.
+I led the teaching assistant team for **Dr. Hamid Reza Zarandi** in Fall 2025 and Spring 2026, coordinating homework, worked solutions, and exam practice. In Spring 2026, I also helped prepare review sessions on number representation, ALU design, and caches.
 
-[Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-architecture/Spring2026)
+[Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-architecture/Fall2025) · [Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-architecture/Spring2026)
 
 #### Computer Networks
 
-For **Dr. Masoud Sabaei**’s Fall 2026 course, I coordinated homework and worked solutions, bringing contributions from several teaching assistants into a consistent format. The team also prepared a sample midterm so students could practice before the exam.
+I led the teaching assistant team for **Dr. Seyed Pouya Hejazi** in Spring 2026, supporting the homework series, worked solutions, and two practical projects. For **Dr. Masoud Sabaei** in Fall 2026, I coordinated homework and solutions across the team, which also prepared a sample midterm.
 
-[Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Fall2026)
+[Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Spring2026) · [Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Fall2026)
 
 #### Operating Systems
 
-I helped coordinate both sections of **Dr. Nastooh Taheri Javan**’s Fall 2026 course. I supported shared homework, practice questions, and the staged systems project so students in both sections worked from consistent requirements.
+I led the teaching assistant team for **Dr. Nastooh Taheri Javan** in Spring 2026, supporting homework, worked solutions, and the course project. In Fall 2026, I helped coordinate shared homework, practice questions, and the staged systems project across both sections.
 
-[Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Fall2026)
+[Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Spring2026) · [Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Fall2026)
+
+#### Data Mining
+
+I served as Head Teaching Assistant for both sections of Data Mining in Spring 2026.
+
+[Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/data-mining/Spring2026)
 
 ### Teaching Assistant
 
-#### Computer Architecture
-
-In Fall 2025, I helped prepare homework, worked solutions, and exam practice for **Dr. Hamid Reza Zarandi**’s course. The assignments gave students practice applying processor and memory concepts.
-
-[Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-architecture/Fall2025)
-
 #### Computer Networks
 
-I helped with homework and worked solutions in **Dr. Masoud Sabaei**’s Fall 2025 course and **Dr. Seyed Pouya Hejazi**’s Spring 2026 course. The Spring course also included two practical projects that applied the networking concepts students saw in homework.
+I helped with the homework series and worked solutions in **Dr. Masoud Sabaei**’s Fall 2025 course.
 
-[Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Fall2025) · [Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Spring2026)
+[Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Fall2025)
 
 #### Operating Systems
 
-I supported homework and project work in **Dr. Seyed Ahmad Javadi**’s Fall 2025 course and **Dr. Nastooh Taheri Javan**’s Spring 2026 course. The Fall course used a three-phase project, while the Spring course paired homework with worked solutions and a separate project.
+I supported homework and a three-phase systems project in **Dr. Seyed Ahmad Javadi**’s Fall 2025 course.
 
-[Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Fall2025) · [Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Spring2026)
+[Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Fall2025)
 
 #### Data Mining
 
