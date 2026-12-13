@@ -1,14 +1,28 @@
-<h1 align="center">Arvin Amirhosseini</h1>
-<p align="center"><strong>Computer Engineering · Software, systems, and teaching</strong></p>
+<p align="center">
+  <img src="assets/profile-arcade-banner.jpg" width="100%" alt="Hey, I’m Arvin Amirhosseini. Computer Engineering · Systems &amp; Teaching." />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arvin-amirhosseini/" title="Arvin Amirhosseini on LinkedIn"><img src="assets/contact/linkedin.svg" width="107" height="38" alt="LinkedIn" /></a>
+  <a href="https://t.me/ARV1N" title="@ARV1N on Telegram"><img src="assets/contact/telegram.svg" width="112" height="38" alt="Telegram" /></a>
+  <a href="https://www.instagram.com/arvin_amh/" title="@arvin_amh on Instagram"><img src="assets/contact/instagram.svg" width="116" height="38" alt="Instagram" /></a>
+  <a href="mailto:arvinmerivina@gmail.com" title="arvinmerivina@gmail.com"><img src="assets/contact/personal-email.svg" width="144" height="38" alt="Personal email" /></a>
+  <a href="mailto:arvin.amirhosseini@aut.ac.ir" title="arvin.amirhosseini@aut.ac.ir"><img src="assets/contact/university-email.svg" width="157" height="38" alt="University email" /></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade-ball.png" />
+    <img src="assets/arcade-ball.gif" width="900" alt="An amber pixel ball bounces off a teal paddle." />
+  </picture>
+</p>
+
 <p align="center">
   <a href="#selected-projects">Projects</a> ·
   <a href="#teaching">Teaching</a> ·
   <a href="#technical-skills">Technical skills</a> ·
-  <a href="#recent-public-work">Public activity</a> ·
-  <a href="https://www.linkedin.com/in/arvin-amirhosseini/">LinkedIn</a>
+  <a href="#recent-public-work">Public activity</a>
 </p>
-
-![A silicon chip and copper traces on a dark circuit board](assets/profile-banner.jpg)
 
 I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirkabir University of Technology. I build software that makes system behavior easier to inspect. My work includes processor and cache simulators, a Persian-language weather dashboard, and contributions to an Android music app. At Tehran Polytechnic, I help students understand computer systems through examples, assignments, and hands-on programming.
 
@@ -31,19 +45,19 @@ I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirka
 
 #### Computer Architecture
 
-I coordinated the homework and solution workflow and helped the team prepare review material on number representation, ALU design, and caches. The review sessions connected worked problems to how datapaths and memory systems behave.
+For **Dr. Hamid Reza Zarandi**’s Spring 2026 course, I coordinated homework and solutions and helped prepare review material on number representation, ALU design, and caches. Our review sessions used worked problems to explain how datapaths and memory systems behave.
 
 [Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-architecture/Spring2026)
 
 #### Computer Networks
 
-I coordinated homework development and worked solutions, bringing multiple teaching assistants’ contributions into a consistent assignment format. The team also prepared a sample midterm that gave students practice before the exam.
+For **Dr. Masoud Sabaei**’s Fall 2026 course, I coordinated homework and worked solutions, bringing contributions from several teaching assistants into a consistent format. The team also prepared a sample midterm so students could practice before the exam.
 
 [Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Fall2026)
 
 #### Operating Systems
 
-I helped coordinate two sections of the course. I supported shared homework, practice questions, and the staged systems project so students in both sections worked from consistent requirements.
+I helped coordinate both sections of **Dr. Nastooh Taheri Javan**’s Fall 2026 course. I supported shared homework, practice questions, and the staged systems project so students in both sections worked from consistent requirements.
 
 [Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Fall2026)
 
@@ -51,25 +65,25 @@ I helped coordinate two sections of the course. I supported shared homework, pra
 
 #### Computer Architecture
 
-I helped prepare homework, worked solutions, and exam practice for the architecture course. The assignments gave students a place to apply the course’s processor and memory concepts through worked problems.
+In Fall 2025, I helped prepare homework, worked solutions, and exam practice for **Dr. Hamid Reza Zarandi**’s course. The assignments gave students practice applying processor and memory concepts.
 
 [Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-architecture/Fall2025)
 
 #### Computer Networks
 
-I helped with homework and worked solutions across two semesters. In Spring 2026, the course also included two projects that let students put networking concepts into practice.
+I helped with homework and worked solutions in **Dr. Masoud Sabaei**’s Fall 2025 course and **Dr. Seyed Pouya Hejazi**’s Spring 2026 course. The Spring course also included two practical projects that applied the networking concepts students saw in homework.
 
 [Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Fall2025) · [Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Spring2026)
 
 #### Operating Systems
 
-I supported homework and project work across two semesters. The Fall course used a three-phase project, while the Spring course paired homework with worked solutions and a separate project.
+I supported homework and project work in **Dr. Seyed Ahmad Javadi**’s Fall 2025 course and **Dr. Nastooh Taheri Javan**’s Spring 2026 course. The Fall course used a three-phase project, while the Spring course paired homework with worked solutions and a separate project.
 
 [Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Fall2025) · [Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Spring2026)
 
 #### Data Mining
 
-I helped prepare exercises, project material, and worked solutions across two sections. The coursework gave students practice with data mining methods through both individual problems and a larger project.
+I helped prepare exercises, project materials, and worked solutions across the Fall 2026 sections taught by **Dr. Maryam Amir Mazlaghani** and **Dr. Ehsan Nazerfard**. Students practiced data mining methods through individual problems and project work.
 
 [Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/data-mining/Fall2026)
 
@@ -77,7 +91,7 @@ I helped prepare exercises, project material, and worked solutions across two se
 
 #### Digital Logic Design
 
-I served on the grading team and evaluated student coursework in digital logic design. My work centered on reviewing solutions and applying the course’s grading criteria consistently.
+I graded coursework for the Fall 2024 course taught by **Prof. Morteza Saheb Zamani** and **Prof. Mehdi Sedighi**. I reviewed students’ digital logic solutions against the course’s grading criteria.
 
 [Fall 2024](https://github.com/Arvin-amh/teaching-portfolio/tree/main/digital-logic-design/Fall2024) · [Course team and materials](https://ce201-aut.github.io/)
 
@@ -85,7 +99,7 @@ I served on the grading team and evaluated student coursework in digital logic d
 
 #### Advanced Programming
 
-I presented in the weekly Java support series and helped students debug their programs during Q&A. I helped prepare exercises for the first session and contributed slides on object composition and UML, two of the topics covered in the ten-session series.
+For the Spring 2025 course taught by **Prof. Amir Kalbasi** and **Prof. Hossein Zeinali**, I presented in the weekly Java support series and helped students debug their programs during Q&A. I helped prepare exercises for the first session and contributed slides on object composition and UML, two topics in the ten-session series.
 
 [Spring 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/advanced-programming/Spring2025) · [Java workshop repository](https://github.com/AUT-Programming/Java-Programming)
 
@@ -178,7 +192,6 @@ Android Media3 for playback.
 
 <!-- public-work:end -->
 
-## Contact
+## Project feedback
 
-- [LinkedIn](https://www.linkedin.com/in/arvin-amirhosseini/) for professional inquiries, collaboration, and teaching.
 - [HavaNama issues](https://github.com/Arvin-amh/HavaNama-Arvin/issues) and [ACA Simulation Lab issues](https://github.com/Arvin-amh/aca-simulation-lab/issues) for project questions, bugs, and suggestions.
