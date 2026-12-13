@@ -27,21 +27,118 @@ I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirka
 
 **Amirkabir University of Technology (Tehran Polytechnic)** · Department of Computer Engineering
 
-| Role | Courses and work |
-| --- | --- |
-| **Head Teaching Assistant** | **Computer Architecture, Computer Networks, and Operating Systems.** Helped coordinate teaching teams, prepare assignments and solutions, and support project work. |
-| **Teaching Assistant** | **Data Mining.** Helped prepare exercises, project materials, and worked solutions. |
-| **Teaching Assistant** | **Advanced Programming.** Helped run Java support sessions and prepared exercises and slides on object composition and UML. [Public Java workshop materials](https://github.com/AUT-Programming/Java-Programming) |
-| **Grading Teaching Assistant** | **Digital Logic Design.** Helped grade coursework. [Public course team and materials](https://ce201-aut.github.io/) |
+### Head Teaching Assistant
+
+#### Computer Architecture
+
+I coordinated the homework and solution workflow and helped the team prepare review material on number representation, ALU design, and caches. The review sessions connected worked problems to how datapaths and memory systems behave.
+
+[Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-architecture/Spring2026)
+
+#### Computer Networks
+
+I coordinated homework development and worked solutions, bringing multiple teaching assistants’ contributions into a consistent assignment format. The team also prepared a sample midterm that gave students practice before the exam.
+
+[Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Fall2026)
+
+#### Operating Systems
+
+I helped coordinate two sections of the course. I supported shared homework, practice questions, and the staged systems project so students in both sections worked from consistent requirements.
+
+[Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Fall2026)
+
+### Teaching Assistant
+
+#### Computer Architecture
+
+I helped prepare homework, worked solutions, and exam practice for the architecture course. The assignments gave students a place to apply the course’s processor and memory concepts through worked problems.
+
+[Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-architecture/Fall2025)
+
+#### Computer Networks
+
+I helped with homework and worked solutions across two semesters. In Spring 2026, the course also included two projects that let students put networking concepts into practice.
+
+[Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Fall2025) · [Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Spring2026)
+
+#### Operating Systems
+
+I supported homework and project work across two semesters. The Fall course used a three-phase project, while the Spring course paired homework with worked solutions and a separate project.
+
+[Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Fall2025) · [Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Spring2026)
+
+#### Data Mining
+
+I helped prepare exercises, project material, and worked solutions across two sections. The coursework gave students practice with data mining methods through both individual problems and a larger project.
+
+[Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/data-mining/Fall2026)
+
+### Grader
+
+#### Digital Logic Design
+
+I served on the grading team and evaluated student coursework in digital logic design. My work centered on reviewing solutions and applying the course’s grading criteria consistently.
+
+[Fall 2024](https://github.com/Arvin-amh/teaching-portfolio/tree/main/digital-logic-design/Fall2024) · [Course team and materials](https://ce201-aut.github.io/)
+
+### Teaching Assistant & Presenter
+
+#### Advanced Programming
+
+I presented in the weekly Java support series and helped students debug their programs during Q&A. I helped prepare exercises for the first session and contributed slides on object composition and UML, two of the topics covered in the ten-session series.
+
+[Spring 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/advanced-programming/Spring2025) · [Java workshop repository](https://github.com/AUT-Programming/Java-Programming)
+
+[Browse the teaching portfolio](https://github.com/Arvin-amh/teaching-portfolio)
 
 ## Technical skills
 
-| Area | Tools and topics |
-| --- | --- |
-| Systems and simulation | C, C++17, Verilog, ARM assembly, OpenGL, gem5, and processor and cache simulation |
-| Web and backend | JavaScript, TypeScript, React, Python, FastAPI, Go, PostgreSQL, and HTTP APIs |
-| Mobile and embedded | Kotlin, Jetpack Compose, Android Media3, Arduino, ESP32, and FreeRTOS |
-| Data and infrastructure | NumPy, pandas, PyTorch, Apache Spark, Docker, Kubernetes, Prometheus, and Grafana |
+**Systems & embedded**
+
+<p>
+  <a href="https://www.open-std.org/jtc1/sc22/wg14/" title="C"><img src="assets/skills/c.svg" width="41" height="41" alt="C" /></a>
+  <a href="https://isocpp.org/" title="C++"><img src="assets/skills/cplusplus.svg" width="41" height="41" alt="C++" /></a>
+  <a href="https://www.khronos.org/opengl/" title="OpenGL"><img src="assets/skills/opengl.svg" width="41" height="41" alt="OpenGL" /></a>
+  <a href="https://docs.arduino.cc/" title="Arduino"><img src="assets/skills/arduino.svg" width="41" height="41" alt="Arduino" /></a>
+</p>
+
+Verilog, ARM assembly, gem5, ESP32, FreeRTOS, and processor and cache simulation.
+
+**Web & backend**
+
+<p>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="assets/skills/javascript.svg" width="41" height="41" alt="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org/docs/" title="TypeScript"><img src="assets/skills/typescript.svg" width="41" height="41" alt="TypeScript" /></a>
+  <a href="https://react.dev/" title="React"><img src="assets/skills/react.svg" width="41" height="41" alt="React" /></a>
+  <a href="https://docs.python.org/3/" title="Python"><img src="assets/skills/python.svg" width="41" height="41" alt="Python" /></a>
+  <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="assets/skills/fastapi.svg" width="41" height="41" alt="FastAPI" /></a>
+  <a href="https://go.dev/doc/" title="Go"><img src="assets/skills/go.svg" width="41" height="41" alt="Go" /></a>
+  <a href="https://www.postgresql.org/docs/" title="PostgreSQL"><img src="assets/skills/postgresql.svg" width="41" height="41" alt="PostgreSQL" /></a>
+</p>
+
+**Mobile**
+
+<p>
+  <a href="https://dev.java/learn/" title="Java"><img src="assets/skills/java.svg" width="41" height="41" alt="Java" /></a>
+  <a href="https://kotlinlang.org/docs/home.html" title="Kotlin"><img src="assets/skills/kotlin.svg" width="41" height="41" alt="Kotlin" /></a>
+  <a href="https://developer.android.com/" title="Android"><img src="assets/skills/android.svg" width="41" height="41" alt="Android" /></a>
+  <a href="https://developer.android.com/compose" title="Jetpack Compose"><img src="assets/skills/jetpackcompose.svg" width="41" height="41" alt="Jetpack Compose" /></a>
+</p>
+
+Android Media3 for playback.
+
+**Data & infrastructure**
+
+<p>
+  <a href="https://numpy.org/doc/" title="NumPy"><img src="assets/skills/numpy.svg" width="41" height="41" alt="NumPy" /></a>
+  <a href="https://pandas.pydata.org/docs/" title="pandas"><img src="assets/skills/pandas.svg" width="41" height="41" alt="pandas" /></a>
+  <a href="https://pytorch.org/docs/" title="PyTorch"><img src="assets/skills/pytorch.svg" width="41" height="41" alt="PyTorch" /></a>
+  <a href="https://spark.apache.org/docs/latest/" title="Apache Spark"><img src="assets/skills/apachespark.svg" width="41" height="41" alt="Apache Spark" /></a>
+  <a href="https://docs.docker.com/" title="Docker"><img src="assets/skills/docker.svg" width="41" height="41" alt="Docker" /></a>
+  <a href="https://kubernetes.io/docs/" title="Kubernetes"><img src="assets/skills/kubernetes.svg" width="41" height="41" alt="Kubernetes" /></a>
+  <a href="https://prometheus.io/docs/" title="Prometheus"><img src="assets/skills/prometheus.svg" width="41" height="41" alt="Prometheus" /></a>
+  <a href="https://grafana.com/docs/" title="Grafana"><img src="assets/skills/grafana.svg" width="41" height="41" alt="Grafana" /></a>
+</p>
 
 ## Education and recognition
 
@@ -49,6 +146,13 @@ I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirka
 - **Silver Medal** · IMC UNION International Mathematics Olympiad, Singapore, 2017. [LinkedIn profile](https://ir.linkedin.com/in/arvin-amirhosseini)
 
 ## Recent public work
+
+<a href="https://github.com/Arvin-amh?tab=overview">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/public-activity.png" />
+    <img src="assets/public-activity.gif" alt="Daily public pushes and pull request events over the last 28 days" width="900" />
+  </picture>
+</a>
 
 <!-- public-work:start -->
 
@@ -58,10 +162,10 @@ I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirka
 
 | Repository | Last push |
 | --- | --- |
+| [teaching-portfolio](https://github.com/Arvin-amh/teaching-portfolio) | 2026-12-13 |
 | [citylab-airport](https://github.com/Arvin-amh/citylab-airport) | 2026-12-13 |
 | [saltysoft-farsi-aid](https://github.com/Arvin-amh/saltysoft-farsi-aid) | 2026-12-13 |
 | [web-log-analytics-mapreduce-spark](https://github.com/Arvin-amh/web-log-analytics-mapreduce-spark) | 2026-12-13 |
-| [real-time-scheduling-simso](https://github.com/Arvin-amh/real-time-scheduling-simso) | 2026-12-13 |
 
 ### Recently merged pull requests
 
