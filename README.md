@@ -1,12 +1,16 @@
-# Arvin Amirhosseini
-
-**Computer Engineering undergraduate and Head Teaching Assistant at Amirkabir University of Technology**
-
-[Projects](#selected-projects) · [Teaching](#teaching) · [Technical skills](#technical-skills) · [Public activity](#recent-public-work) · [Contact](#contact)
+<h1 align="center">Arvin Amirhosseini</h1>
+<p align="center"><strong>Computer Engineering · Software, systems, and teaching</strong></p>
+<p align="center">
+  <a href="#selected-projects">Projects</a> ·
+  <a href="#teaching">Teaching</a> ·
+  <a href="#technical-skills">Technical skills</a> ·
+  <a href="#recent-public-work">Public activity</a> ·
+  <a href="https://www.linkedin.com/in/arvin-amirhosseini/">LinkedIn</a>
+</p>
 
 ![A silicon chip and copper traces on a dark circuit board](assets/profile-banner.jpg)
 
-I build software that makes system behavior easier to inspect. My work includes processor and cache simulators, a Persian-language weather dashboard, and contributions to an Android music app. At Tehran Polytechnic, I help students understand computer systems through examples, assignments, and hands-on programming.
+I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirkabir University of Technology. I build software that makes system behavior easier to inspect. My work includes processor and cache simulators, a Persian-language weather dashboard, and contributions to an Android music app. At Tehran Polytechnic, I help students understand computer systems through examples, assignments, and hands-on programming.
 
 ## Selected projects
 
@@ -16,6 +20,8 @@ I build software that makes system behavior easier to inspect. My work includes 
 | [HavaNama](https://github.com/Arvin-amh/HavaNama-Arvin) · [Live demo](https://arvin-amh.github.io/HavaNama-Arvin/) | A right-to-left weather dashboard with Persian and English city search, a seven-day forecast, and a browser cache that keeps the last available results accessible when a request fails. **JavaScript, HTML, CSS, Open-Meteo.** |
 | [CityLab Airport](https://github.com/Arvin-amh/Computer-Graphics-Fall-2026/tree/team17/teams/team17/src) | A team-built, navigable 3D airport scene. I worked on terminal interiors, parking and circulation routes, runway geometry, and how visitors move through the scene. **C++17, OpenGL, CMake.** |
 | [Nava](https://github.com/AmirhosseinAghighi/Nava) · [My pull requests](https://github.com/AmirhosseinAghighi/Nava/pulls?q=is%3Apr+author%3AArvin-amh) | A team Android app for music streaming and messaging. My contributions include paginated search, playback and playlist interactions, and real-time conversations. **Kotlin, Jetpack Compose, Media3, Supabase.** |
+
+[Browse my public repositories](https://github.com/Arvin-amh?tab=repositories)
 
 ## Teaching
 
