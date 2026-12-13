@@ -18,10 +18,10 @@ I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirka
 | --- | --- |
 | [ACA Simulation Lab](https://github.com/Arvin-amh/aca-simulation-lab) | An interactive lab for comparing Scoreboarding and Tomasulo instruction scheduling, testing cache replacement policies, and exploring MESI coherence and false sharing with configurable traces. **React, TypeScript, Python, FastAPI.** |
 | [HavaNama](https://github.com/Arvin-amh/HavaNama-Arvin) · [Live demo](https://arvin-amh.github.io/HavaNama-Arvin/) | A right-to-left weather dashboard with Persian and English city search, a seven-day forecast, and a browser cache that keeps the last available results accessible when a request fails. **JavaScript, HTML, CSS, Open-Meteo.** |
-| [CityLab Airport](https://github.com/Arvin-amh/Computer-Graphics-Fall-2026/tree/team17/teams/team17/src) | A team-built, navigable 3D airport scene. I worked on terminal interiors, parking and circulation routes, runway geometry, and how visitors move through the scene. **C++17, OpenGL, CMake.** |
-| [Nava](https://github.com/AmirhosseinAghighi/Nava) · [My pull requests](https://github.com/AmirhosseinAghighi/Nava/pulls?q=is%3Apr+author%3AArvin-amh) | A team Android app for music streaming and messaging. My contributions include paginated search, playback and playlist interactions, and real-time conversations. **Kotlin, Jetpack Compose, Media3, Supabase.** |
+| [CityLab Airport](https://github.com/Arvin-amh/citylab-airport) · [Team source](https://github.com/Arvin-amh/Computer-Graphics-Fall-2026/tree/team17/teams/team17/src) | A team-built, navigable 3D airport scene. I worked on terminal interiors, parking and circulation routes, runway geometry, and how visitors move through the scene. **C++17, OpenGL, CMake.** |
+| [Nava](https://github.com/Arvin-amh/nava-music-and-social) · [My pull requests](https://github.com/AmirhosseinAghighi/Nava/pulls?q=is%3Apr+author%3AArvin-amh) | A team Android app for music streaming and messaging. My contributions include paginated search, playback and playlist interactions, and real-time conversations. **Kotlin, Jetpack Compose, Media3, Supabase.** |
 
-[Browse my public repositories](https://github.com/Arvin-amh?tab=repositories)
+[Browse the complete project portfolio](PROJECTS.md) · [All public repositories](https://github.com/Arvin-amh?tab=repositories)
 
 ## Teaching
 
