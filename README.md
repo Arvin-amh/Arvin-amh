@@ -3,6 +3,13 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/typing-static.svg" />
+    <img src="assets/typing.svg" width="100%" alt="Head TA at Amirkabir University of Technology · Building processor and cache simulators · iPhone and Apple Watch companion for Ray-Ban Meta · Systems, embedded, mobile, desktop · Teaching computer systems with hands-on code" />
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/arvin-amirhosseini/" title="Arvin Amirhosseini on LinkedIn"><img src="assets/contact/linkedin.svg" width="107" height="38" alt="LinkedIn" /></a>
   <a href="https://t.me/ARV1N" title="@ARV1N on Telegram"><img src="assets/contact/telegram.svg" width="112" height="38" alt="Telegram" /></a>
   <a href="https://www.instagram.com/arvin_amh/" title="@arvin_amh on Instagram"><img src="assets/contact/instagram.svg" width="116" height="38" alt="Instagram" /></a>
@@ -28,14 +35,23 @@ I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirka
 
 ## Selected projects
 
-| Project | What I built or contributed |
-| --- | --- |
-| [ACA Simulation Lab](https://github.com/Arvin-amh/aca-simulation-lab) | An interactive lab for comparing Scoreboarding and Tomasulo instruction scheduling, testing cache replacement policies, and exploring MESI coherence and false sharing with configurable traces. **React, TypeScript, Python, FastAPI.** |
-| [LensEcho](projects/lensecho.md) | An iPhone and Apple Watch companion for Ray-Ban Meta Gen 3 glasses. It sends photos captured with the glasses to Codex, plays spoken replies over Bluetooth, and syncs the answers to Apple Watch. It also supports Persian voice follow-ups in the same conversation. **Swift, watchOS, Meta Wearables SDK, Node.js, Piper.** |
-| [InkedLin Desktop](https://github.com/Arvin-amh/inkedlin-desktop) · [Server milestone](https://github.com/Arvin-amh/inkedlin-server-midterm) | A full-stack professional networking app with profiles, a feed, comments, messaging, and job listings. I co-built the project across two milestones and worked on the Java server, PostgreSQL access, and post handling. The JavaFX desktop client connects to that backend. **Java, JavaFX, PostgreSQL, Maven.** |
-| [Nava](https://github.com/Arvin-amh/nava-music-and-social) · [My pull requests](https://github.com/AmirhosseinAghighi/Nava/pulls?q=is%3Apr+author%3AArvin-amh) | A team Android app for music streaming and messaging. My contributions include paginated search, playback and playlist interactions, and real-time conversations. **Kotlin, Jetpack Compose, Media3, Supabase.** |
+<p align="center">
+  <a href="https://github.com/Arvin-amh/aca-simulation-lab"><img src="assets/cards/aca-simulation-lab.svg" width="49%" alt="ACA Simulation Lab: an interactive lab for comparing Scoreboarding and Tomasulo scheduling, testing cache replacement policies, and exploring MESI coherence and false sharing. React, TypeScript, Python, FastAPI." /></a>
+  <a href="projects/lensecho.md"><img src="assets/cards/lensecho.svg" width="49%" alt="LensEcho: an iPhone and Apple Watch companion for Ray-Ban Meta Gen 3 glasses with spoken replies and Persian voice follow-ups. Swift, watchOS, Meta Wearables SDK, Node.js, Piper." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Arvin-amh/inkedlin-desktop"><img src="assets/cards/inkedlin.svg" width="49%" alt="InkedLin: a full-stack professional networking app. I worked on the Java server, PostgreSQL access, and post handling. Java, JavaFX, PostgreSQL, Maven." /></a>
+  <a href="https://github.com/Arvin-amh/nava-music-and-social"><img src="assets/cards/nava.svg" width="49%" alt="Nava: a team Android app for music streaming and messaging. Kotlin, Jetpack Compose, Media3, Supabase." /></a>
+</p>
 
-[Browse the complete project portfolio](PROJECTS.md) · [All public repositories](https://github.com/Arvin-amh?tab=repositories)
+<p align="center">
+  <sub>
+    <a href="https://github.com/Arvin-amh/inkedlin-server-midterm">InkedLin server milestone</a> ·
+    <a href="https://github.com/AmirhosseinAghighi/Nava/pulls?q=is%3Apr+author%3AArvin-amh">My Nava pull requests</a> ·
+    <a href="PROJECTS.md">Complete project portfolio</a> ·
+    <a href="https://github.com/Arvin-amh?tab=repositories">All public repositories</a>
+  </sub>
+</p>
 
 ## Teaching
 
@@ -43,59 +59,91 @@ I’m a Computer Engineering undergraduate and Head Teaching Assistant at Amirka
 
 ### Head Teaching Assistant
 
-#### Computer Architecture
+<details>
+<summary><b>Computer Architecture</b> · Dr. Hamid Reza Zarandi · Fall 2025, Spring 2026</summary>
+<br />
 
 I led the teaching assistant team for **Dr. Hamid Reza Zarandi** in Fall 2025 and Spring 2026, coordinating homework, worked solutions, and exam practice. In Spring 2026, I also helped prepare review sessions on number representation, ALU design, and caches.
 
 [Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-architecture/Fall2025) · [Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-architecture/Spring2026)
 
-#### Computer Networks
+</details>
+
+<details>
+<summary><b>Computer Networks</b> · Dr. Seyed Pouya Hejazi, Dr. Masoud Sabaei · Spring 2026, Fall 2026</summary>
+<br />
 
 I led the teaching assistant team for **Dr. Seyed Pouya Hejazi** in Spring 2026, supporting the homework series, worked solutions, and two practical projects. For **Dr. Masoud Sabaei** in Fall 2026, I coordinated homework and solutions across the team, which also prepared a sample midterm.
 
 [Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Spring2026) · [Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Fall2026)
 
-#### Operating Systems
+</details>
+
+<details>
+<summary><b>Operating Systems</b> · Dr. Nastooh Taheri Javan · Spring 2026, Fall 2026</summary>
+<br />
 
 I led the teaching assistant team for **Dr. Nastooh Taheri Javan** in Spring 2026, supporting homework, worked solutions, and the course project. In Fall 2026, I helped coordinate shared homework, practice questions, and the staged systems project across both sections.
 
 [Spring 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Spring2026) · [Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Fall2026)
 
-#### Data Mining
+</details>
+
+<details>
+<summary><b>Data Mining</b> · Dr. Maryam Amir Mazlaghani, Dr. Ehsan Nazerfard · Fall 2026</summary>
+<br />
 
 I helped prepare exercises, project materials, and worked solutions across the Fall 2026 sections taught by **Dr. Maryam Amir Mazlaghani** and **Dr. Ehsan Nazerfard**. Students practiced data mining methods through individual problems and project work.
 
 [Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/data-mining/Fall2026)
 
+</details>
+
 ### Teaching Assistant
 
-#### Computer Networks
+<details>
+<summary><b>Computer Networks</b> · Dr. Masoud Sabaei · Fall 2025</summary>
+<br />
 
 I helped with the homework series and worked solutions in **Dr. Masoud Sabaei**’s Fall 2025 course.
 
 [Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/computer-networks/Fall2025)
 
-#### Operating Systems
+</details>
+
+<details>
+<summary><b>Operating Systems</b> · Dr. Seyed Ahmad Javadi · Fall 2025</summary>
+<br />
 
 I supported homework and a three-phase systems project in **Dr. Seyed Ahmad Javadi**’s Fall 2025 course.
 
 [Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/operating-systems/Fall2025)
 
+</details>
+
 ### Grader
 
-#### Digital Logic Design
+<details>
+<summary><b>Digital Logic Design</b> · Prof. Morteza Saheb Zamani, Prof. Mehdi Sedighi · Fall 2024</summary>
+<br />
 
 I graded coursework for the Fall 2024 course taught by **Prof. Morteza Saheb Zamani** and **Prof. Mehdi Sedighi**. I reviewed students’ digital logic solutions against the course’s grading criteria.
 
 [Fall 2024](https://github.com/Arvin-amh/teaching-portfolio/tree/main/digital-logic-design/Fall2024) · [Course team and materials](https://ce201-aut.github.io/)
 
+</details>
+
 ### Teaching Assistant & Presenter
 
-#### Advanced Programming
+<details>
+<summary><b>Advanced Programming</b> · Prof. Amir Kalbasi, Prof. Hossein Zeinali · Spring 2025</summary>
+<br />
 
 For the Spring 2025 course taught by **Prof. Amir Kalbasi** and **Prof. Hossein Zeinali**, I presented in the weekly Java support series and helped students debug their programs during Q&A. I helped prepare exercises for the first session and contributed slides on object composition and UML, two topics in the ten-session series.
 
 [Spring 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/advanced-programming/Spring2025) · [Java workshop repository](https://github.com/AUT-Programming/Java-Programming)
+
+</details>
 
 [Browse the teaching portfolio](https://github.com/Arvin-amh/teaching-portfolio)
 
@@ -148,12 +196,24 @@ Android Media3 for playback.
   <a href="https://grafana.com/docs/" title="Grafana"><img src="assets/skills/grafana.svg" width="41" height="41" alt="Grafana" /></a>
 </p>
 
+<p align="center">
+  <img src="assets/languages.svg" width="100%" alt="Share of code by language across my public repositories, refreshed weekly." />
+</p>
+
 ## Education and recognition
 
 - **B.Sc. studies in Computer Engineering** · Amirkabir University of Technology, Tehran, Iran.
 - **Silver Medal** · IMC UNION International Mathematics Olympiad, Singapore, 2017. [LinkedIn profile](https://ir.linkedin.com/in/arvin-amirhosseini)
 
 ## Recent public work
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arvin-amh/Arvin-amh/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arvin-amh/Arvin-amh/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/Arvin-amh/Arvin-amh/output/snake-dark.svg" width="100%" alt="An amber snake eats my GitHub contribution graph." />
+  </picture>
+</p>
 
 <a href="https://github.com/Arvin-amh?tab=overview">
   <picture>
