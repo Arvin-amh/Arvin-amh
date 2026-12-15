@@ -1,0 +1,38 @@
+name: Draw contribution snake
+
+on:
+  schedule:
+    - cron: '7 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Draw the snake in the banner's colors
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#f4af6f&color_dots=#16252f,#1c4b4b,#25736d,#36a69b,#55dacf
+            dist/snake-light.svg?palette=github-light&color_snake=#e0873a&color_dots=#ebf0f2,#b3e8e1,#74d2c6,#34a89c,#1d746c
+      - name: Publish to the output branch
+        env:
+          REPO: ${{ github.repository }}
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snake-dark.svg snake-light.svg
+          git commit -q -m "Draw contribution snake"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${REPO}.git" output
