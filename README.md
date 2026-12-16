@@ -121,6 +121,16 @@ I supported homework and a three-phase systems project in **Dr. Seyed Ahmad Java
 
 </details>
 
+<details>
+<summary><b>Software Engineering 1</b> · Scrum master · Fall 2025, Fall 2026</summary>
+<br />
+
+I mentor student teams as their scrum master through the course's multi-phase microservice project. In **Prof. Amir Kalbasi**’s Fall 2025 course, I guided two teams from requirements to a Dockerized service in the shared repository. In Fall 2026, I mentor the Tea++ team on its Route Design service.
+
+[Fall 2025](https://github.com/Arvin-amh/teaching-portfolio/tree/main/software-engineering-1/Fall2025) · [Fall 2026](https://github.com/Arvin-amh/teaching-portfolio/tree/main/software-engineering-1/Fall2026) · [Course channel](https://t.me/AUT_Software_Engineering)
+
+</details>
+
 ### Grader
 
 <details>
