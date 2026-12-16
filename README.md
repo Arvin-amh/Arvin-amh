@@ -121,8 +121,10 @@ I supported homework and a three-phase systems project in **Dr. Seyed Ahmad Java
 
 </details>
 
+### Teaching Assistant & Scrum master
+
 <details>
-<summary><b>Software Engineering 1</b> · Scrum master · Fall 2025, Fall 2026</summary>
+<summary><b>Software Engineering 1</b> · Prof. Amir Kalbasi · Fall 2025, Fall 2026</summary>
 <br />
 
 I mentor student teams as their scrum master through the course's multi-phase microservice project. In **Prof. Amir Kalbasi**’s Fall 2025 course, I guided two teams from requirements to a Dockerized service in the shared repository. In Fall 2026, I mentor the Tea++ team on its Route Design service.
