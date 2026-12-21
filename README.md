@@ -242,19 +242,19 @@ Android Media3 for playback.
 
 | Repository | Last push |
 | --- | --- |
-| [teaching-portfolio](https://github.com/Arvin-amh/teaching-portfolio) | 2026-12-13 |
+| [teaching-portfolio](https://github.com/Arvin-amh/teaching-portfolio) | 2026-12-16 |
+| [aca-simulation-lab](https://github.com/Arvin-amh/aca-simulation-lab) | 2026-12-16 |
 | [citylab-airport](https://github.com/Arvin-amh/citylab-airport) | 2026-12-13 |
 | [saltysoft-farsi-aid](https://github.com/Arvin-amh/saltysoft-farsi-aid) | 2026-12-13 |
-| [web-log-analytics-mapreduce-spark](https://github.com/Arvin-amh/web-log-analytics-mapreduce-spark) | 2026-12-13 |
 
 ### Recently merged pull requests
 
 | Pull request | Repository | Merged |
 | --- | --- | --- |
-| [Keep malformed forecast responses out of the cache](https://github.com/Arvin-amh/HavaNama-Arvin/pull/2) | Arvin-amh/HavaNama-Arvin | 2026-12-13 |
-| [Recover from stalled weather requests](https://github.com/Arvin-amh/HavaNama-Arvin/pull/1) | Arvin-amh/HavaNama-Arvin | 2026-12-13 |
-| [Enhance playlists, home experience, and offline playback](https://github.com/AmirhosseinAghighi/Nava/pull/2) | AmirhosseinAghighi/Nava | 2026-07-22 |
-| [improvements for login &amp; playback and search design](https://github.com/AmirhosseinAghighi/Nava/pull/1) | AmirhosseinAghighi/Nava | 2026-07-22 |
+| [Move Software Engineering 1 under Teaching Assistant &amp; Scrum master](https://github.com/Arvin-amh/Arvin-amh/pull/3) | Arvin-amh/Arvin-amh | 2026-12-16 |
+| [Merge teaching-assistant into the teaching portfolio](https://github.com/Arvin-amh/teaching-portfolio/pull/3) | Arvin-amh/teaching-portfolio | 2026-12-16 |
+| [Add Software Engineering 1 to the teaching section](https://github.com/Arvin-amh/Arvin-amh/pull/2) | Arvin-amh/Arvin-amh | 2026-12-16 |
+| [Name the Software Engineering 1 project phases](https://github.com/Arvin-amh/teaching-portfolio/pull/2) | Arvin-amh/teaching-portfolio | 2026-12-16 |
 
 <!-- public-work:end -->
 
