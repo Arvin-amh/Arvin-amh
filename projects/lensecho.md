@@ -2,6 +2,8 @@
 
 LensEcho is a development prototype for Ray-Ban Meta Gen 3, iPhone, and Apple Watch. Pressing the glasses’ capture button sends a photo and a configured prompt to a Codex conversation. The bridge turns the reply into speech, and iPhone plays it through the glasses over Bluetooth.
 
+![LensEcho iPhone app in the simulator: home screen and audio settings](../assets/lensecho-screens.png)
+
 ## What I built
 
 - An iPhone companion that handles photo capture, chat selection, answer history, and Bluetooth playback.
