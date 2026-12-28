@@ -242,19 +242,19 @@ Android Media3 for playback.
 
 | Repository | Last push |
 | --- | --- |
+| [citylab-airport](https://github.com/Arvin-amh/citylab-airport) | 2026-12-22 |
+| [HavaNama-Arvin](https://github.com/Arvin-amh/HavaNama-Arvin) | 2026-12-22 |
+| [dino-evolution](https://github.com/Arvin-amh/dino-evolution) | 2026-12-22 |
 | [teaching-portfolio](https://github.com/Arvin-amh/teaching-portfolio) | 2026-12-16 |
-| [aca-simulation-lab](https://github.com/Arvin-amh/aca-simulation-lab) | 2026-12-16 |
-| [citylab-airport](https://github.com/Arvin-amh/citylab-airport) | 2026-12-13 |
-| [saltysoft-farsi-aid](https://github.com/Arvin-amh/saltysoft-farsi-aid) | 2026-12-13 |
 
 ### Recently merged pull requests
 
 | Pull request | Repository | Merged |
 | --- | --- | --- |
+| [Add Mirza, a web app and Telegram bot for joining classes from any device](https://github.com/mahanzavari/ssalc-ot-rik-project/pull/2) | mahanzavari/ssalc-ot-rik-project | 2026-12-27 |
 | [Move Software Engineering 1 under Teaching Assistant &amp; Scrum master](https://github.com/Arvin-amh/Arvin-amh/pull/3) | Arvin-amh/Arvin-amh | 2026-12-16 |
 | [Merge teaching-assistant into the teaching portfolio](https://github.com/Arvin-amh/teaching-portfolio/pull/3) | Arvin-amh/teaching-portfolio | 2026-12-16 |
 | [Add Software Engineering 1 to the teaching section](https://github.com/Arvin-amh/Arvin-amh/pull/2) | Arvin-amh/Arvin-amh | 2026-12-16 |
-| [Name the Software Engineering 1 project phases](https://github.com/Arvin-amh/teaching-portfolio/pull/2) | Arvin-amh/teaching-portfolio | 2026-12-16 |
 
 <!-- public-work:end -->
 
